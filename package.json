@@ -1,0 +1,23 @@
+{
+  "name": "first-project-minibank",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lholme23/first-project-minibank.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/lholme23/first-project-minibank/issues"
+  },
+  "homepage": "https://github.com/lholme23/first-project-minibank#readme",
+  "devDependencies": {
+    "@playwright/test": "^1.58.0",
+    "@types/node": "^25.0.10"
+  }
+}
